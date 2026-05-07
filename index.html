@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Argentina | Proyecto Integrador</title>
+    <!-- Vinculamos el archivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="welcome-msg">Bienvenidos a ViajesYa</h1>
+        <button id="theme-toggle">Cambiar Modo Oscuro</button>
+    </header>
+
+    <section id="personalizacion">
+        <div class="input-group">
+            <input type="text" id="user-name" placeholder="Escribí tu nombre">
+            <button id="btn-greet">Saludar</button>
+        </div>
+    </section>
+
+    <main>
+        <section id="destinos">
+            <h2 class="titulo-seccion">Destinos Destacados</h2>
+            <div class="contenedor-cards">
+                
+                <!-- Tarjeta 1 -->
+                <article class="card">
+                    <img src="https://tripin.travel/wp-content/uploads/2017/08/Tafi-del-Valle-Ministerio-de-Turismo-de-la-Naci%C3%B3n-Argentina-1-1024x512.jpg.webp" alt="Tafí del Valle">
+                    <h3>Tafí del Valle</h3>
+                    <p>Montañas y lagos en el corazón de Tucumán. Ideal para descansar.</p>
+                    <button class="btn-info">Ver más</button>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="card">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/ed/a5/17/foz-do-iguacu.jpg?w=700&h=400&s=1" alt="Cataratas del Iguazú">
+                    <h3>Cataratas del Iguazú</h3>
+                    <p>Viví la fuerza de la naturaleza en una de las maravillas del mundo.</p>
+                    <button class="btn-info">Ver más</button>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="card">
+                    <img src="https://media.airedesantafe.com.ar/p/ad479dfc2f0857c9c579c40bead22337/adjuntos/268/imagenes/003/778/0003778062/1200x0/smart/imagepng.png" alt="Bariloche">
+                    <h3>San Carlos de Bariloche</h3>
+                    <p>Nieve, chocolate y los paisajes más increíbles de la Patagonia.</p>
+                    <button class="btn-info">Ver más</button>
+                </article>
+
+                <!-- Tarjeta 4 -->
+                <article class="card">
+                    <img src="https://statics.forbesargentina.com/2020/10/crop/5f85a000d27f6__822x822.webp" alt="Mendoza">
+                    <h3>Mendoza</h3>
+                    <p>Recorré las mejores bodegas al pie de la Cordillera de los Andes.</p>
+                    <button class="btn-info">Ver más</button>
+                </article>
+
+                <!-- Tarjeta 5 -->
+                <article class="card">
+                    <img src="https://statics.somosjujuy.com.ar/2026/01/crop/69773e64661b1__993x610.webp" alt="Salta">
+                    <h3>Salta "La Linda"</h3>
+                    <p>Cultura, peñas y el famoso Tren a las Nubes en el norte argentino.</p>
+                    <button class="btn-info">Ver más</button>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h3>Contacto</h3>
+            <p>¿Tenés dudas? Dejanos tu consulta.</p>
+            <button id="btn-enviar">Enviar Consulta</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Desarrollado por [Tu Nombre] | Comisión [Tu Comisión]</p>
+    </footer>
+
+    <!-- Vinculamos el archivo de lógica de JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
